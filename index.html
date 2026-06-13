@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Davi Oliveira - Portfólio</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-logo"><a href="index.html">Davi Oliveira</a></div>
+            <ul class="nav-links">
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#contato">Contato</a></li>
+                <li><a href="jogo.html">Jogo</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="sobre" class="section hero">
+            <div class="container perfil-container">
+                <div class="perfil-foto">
+                    <div class="avatar-placeholder">DS</div>
+                </div>
+                <div class="perfil-info">
+                    <p class="boas-vindas">Olá, eu sou</p>
+                    <h1>Davi Oliveira Silva</h1>
+                    <p class="subtitulo">Estudante de Análise e Desenvolvimento de Sistemas</p>
+                    <p>
+                        Atualmente curso <strong>ADS</strong> no <strong>IFRO</strong> (Instituto Federal de Rondônia) 
+                        e estou mergulhando de cabeça no mundo da tecnologia. Tenho 19 anos e gosto de explorar 
+                        novas linguagens de programação, frameworks e ferramentas que me ajudem a criar soluções inovadoras.
+                    </p>
+                    <p>
+                        Busco constantemente aprender novas tecnologias e aplicar meus conhecimentos 
+                        em projetos práticos. Este site é parte do meu aprendizado em desenvolvimento web.
+                    </p>
+                    <ul class="info-lista">
+                        <li><span class="info-icone">&#127891;</span> IFRO - ADS</li>
+                        <li><span class="info-icone">&#128197;</span> 19 anos</li>
+                        <li><span class="info-icone">&#128205;</span> Rondônia, Brasil</li>
+                        <li><span class="info-icone">&#128187;</span> Desenvolvimento Backend e Análise de Dados</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="habilidades" class="section section-alt">
+            <div class="container">
+                <h2 class="section-title">Tecnologias que estudo</h2>
+                <p class="section-desc">Linguagens e ferramentas que estou aprendendo e utilizando</p>
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <i class="devicon-html5-plain skill-icon colored"></i>
+                        <h3>HTML</h3>
+                        <div class="skill-bar"><div class="skill-fill" style="width:75%"></div></div>
+                    </div>
+                    <div class="skill-card">
+                        <i class="devicon-css3-plain skill-icon colored"></i>
+                        <h3>CSS</h3>
+                        <div class="skill-bar"><div class="skill-fill" style="width:65%"></div></div>
+                    </div>
+                    <div class="skill-card">
+                        <i class="devicon-javascript-plain skill-icon colored"></i>
+                        <h3>JavaScript</h3>
+                        <div class="skill-bar"><div class="skill-fill" style="width:50%"></div></div>
+                    </div>
+                    <div class="skill-card">
+                        <i class="devicon-python-plain skill-icon colored"></i>
+                        <h3>Python</h3>
+                        <div class="skill-bar"><div class="skill-fill" style="width:60%"></div></div>
+                    </div>
+                    <div class="skill-card">
+                        <i class="devicon-java-plain skill-icon colored"></i>
+                        <h3>Java</h3>
+                        <div class="skill-bar"><div class="skill-fill" style="width:40%"></div></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" class="section section-gradient">
+            <div class="container">
+                <h2 class="section-title">Entre em Contato</h2>
+                <p class="section-desc">Preencha o formulário abaixo para me enviar uma mensagem</p>
+
+                <form id="formContato" class="form-contato" novalidate>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="nome">Nome completo</label>
+                            <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+                            <span class="erro" id="erroNome"></span>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">E-mail</label>
+                            <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+                            <span class="erro" id="erroEmail"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="telefone">Telefone</label>
+                            <input type="tel" id="telefone" name="telefone" placeholder="(XX) XXXXX-XXXX" required>
+                            <span class="erro" id="erroTelefone"></span>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group full">
+                            <label for="assunto">Assunto</label>
+                            <select id="assunto" name="assunto" required>
+                                <option value="">Selecione...</option>
+                                <option value="duvida">Dúvida</option>
+                                <option value="sugestao">Sugestão</option>
+                                <option value="projeto">Projeto</option>
+                                <option value="parceria">Parceria</option>
+                                <option value="outro">Outro</option>
+                            </select>
+                            <span class="erro" id="erroAssunto"></span>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group full">
+                            <label>Prefere ser chamado(a) por:</label>
+                            <div class="radio-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="tratamento" value="senhor" required>
+                                    Senhor
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="tratamento" value="senhora">
+                                    Senhora
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="tratamento" value="neutro">
+                                    Neutro
+                                </label>
+                            </div>
+                            <span class="erro" id="erroTratamento"></span>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group full">
+                            <label>Interesses:</label>
+                            <div class="checkbox-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="interesses" value="html">
+                                    HTML
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="interesses" value="css">
+                                    CSS
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="interesses" value="js">
+                                    JavaScript
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="interesses" value="design">
+                                    Design
+                                </label>
+                            </div>
+                            <span class="erro" id="erroInteresses"></span>
+                        </div>
+                    </div>
+
+                    <div class="form-group full">
+                        <label for="mensagem">Mensagem</label>
+                        <textarea id="mensagem" name="mensagem" rows="5" placeholder="Digite sua mensagem..." required></textarea>
+                        <span class="erro" id="erroMensagem"></span>
+                    </div>
+
+                    <button type="submit" class="btn-submit">Enviar</button>
+                </form>
+
+                <div id="formSucesso" class="form-sucesso oculto">
+                    <p>Mensagem enviada com sucesso! Obrigado pelo contato.</p>
+                </div>
+                <div id="formErro" class="form-sucesso form-erro oculto">
+                    <p>Erro ao enviar. Tente novamente mais tarde.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Davi Oliveira Silva. Todos os direitos reservados.</p>
+            <p><a href="jogo.html">Conheça o Jogo Matemágica</a></p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

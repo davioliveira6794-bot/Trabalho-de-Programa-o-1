@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matemágica - Jogo Educativo</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/jogo.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-logo"><a href="index.html">Davi Oliveira</a></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="index.html#sobre">Sobre</a></li>
+                <li><a href="index.html#habilidades">Habilidades</a></li>
+                <li><a href="index.html#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="jogo-main">
+        <div class="container">
+            <div class="topo-jogo">
+                <h1 class="titulo-jogo">Matemágica</h1>
+                <p class="subtitulo-jogo">Arraste o resultado para a operação correta!</p>
+            </div>
+
+            <div class="info-bar">
+                <div class="info-item">
+                    <span class="info-label">Nível</span>
+                    <span class="info-value" id="nivelAtual">1</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Acertos</span>
+                    <span class="info-value" id="acertos">0</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Erros</span>
+                    <span class="info-value" id="erros">0</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Tempo</span>
+                    <span class="info-value" id="timer">00:00</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Recorde</span>
+                    <span class="info-value" id="recorde">--:--</span>
+                </div>
+            </div>
+
+            <div class="progress-container">
+                <div class="progress-bar" id="progressBar"></div>
+            </div>
+
+            <div class="level-tabs" id="levelTabs">
+                <button class="level-tab active" data-nivel="0">Fácil</button>
+                <button class="level-tab" data-nivel="1">Médio</button>
+                <button class="level-tab" data-nivel="2">Difícil</button>
+                <button class="level-tab" data-nivel="3">Mestre</button>
+            </div>
+
+            <div class="jogo-card">
+                <div class="grid-label">Operações</div>
+                <div class="grid-operacoes" id="gridOperacoes"></div>
+
+                <div class="divisoria"></div>
+
+                <div class="grid-label">Resultados</div>
+                <div class="grid-resultados" id="gridResultados"></div>
+            </div>
+
+            <div class="acoes">
+                <button class="btn-reiniciar" id="btnReiniciar">Reiniciar Jogo</button>
+            </div>
+        </div>
+    </main>
+
+    <div class="modal-overlay oculto" id="modalVitoria">
+        <div class="modal-conteudo">
+            <div class="modal-icon">&#127942;</div>
+            <h2 class="modal-titulo">Parabéns!</h2>
+            <p class="modal-subtitulo">Você completou o nível!</p>
+            <div class="modal-stats">
+                <div class="stat-item">
+                    <span class="stat-label">Pontuação</span>
+                    <span class="stat-value" id="modalPontos">0</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Tempo</span>
+                    <span class="stat-value" id="modalTempo">00:00</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Acertos</span>
+                    <span class="stat-value" id="modalAcertos">0%</span>
+                </div>
+            </div>
+            <div class="modal-msg-recorde oculto" id="msgRecorde">&#127881; Novo recorde!</div>
+            <button class="btn-reiniciar" id="btnProximoNivel">Próximo Nível</button>
+            <button class="btn-reiniciar btn-secundario" id="btnJogarNovamente">Jogar Novamente</button>
+        </div>
+    </div>
+
+    <div class="modal-overlay oculto" id="modalConcluido">
+        <div class="modal-conteudo">
+            <div class="modal-icon">&#127881;</div>
+            <h2 class="modal-titulo">Jogo Concluído!</h2>
+            <p class="modal-subtitulo">Você venceu todos os níveis!</p>
+            <div class="modal-stats">
+                <div class="stat-item">
+                    <span class="stat-label">Pontuação Total</span>
+                    <span class="stat-value" id="modalTotalPontos">0</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Melhor Tempo</span>
+                    <span class="stat-value" id="modalMelhorTempo">00:00</span>
+                </div>
+            </div>
+            <button class="btn-reiniciar" id="btnReiniciarTudo">Jogar Novamente</button>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Davi Oliveira Silva - Matemágica</p>
+            <p><a href="index.html">Voltar para página inicial</a></p>
+        </div>
+    </footer>
+
+    <script src="js/jogo.js"></script>
+</body>
+</html>
